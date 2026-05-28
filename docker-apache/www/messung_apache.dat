@@ -1,0 +1,12 @@
+Clients Requests_per_sec
+0      0
+20     25824.86 [#/sec] (mean)
+40     25313.75 [#/sec] (mean)
+60     29426.09 [#/sec] (mean)
+80     26373.90 [#/sec] (mean)
+100     28541.77 [#/sec] (mean)
+120     31183.63 [#/sec] (mean)
+140     28188.55 [#/sec] (mean)
+160     12019.60 [#/sec] (mean)
+180     10732.92 [#/sec] (mean)
+200     10745.78 [#/sec] (mean)
